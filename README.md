@@ -1,4 +1,4 @@
-<img width="2452" height="2900" alt="TV_Adware_-_Evil_Red_Eyes" src="https://github.com/user-attachments/assets/73d019f9-23f3-45af-9e68-2b814cb301d1" />
+<img width="100" height="100" alt="TV_Adware_-_Evil_Red_Eyes" src="https://github.com/user-attachments/assets/73d019f9-23f3-45af-9e68-2b814cb301d1" />
 
 helooo
 
