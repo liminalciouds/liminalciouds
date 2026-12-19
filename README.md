@@ -1,6 +1,4 @@
-<img width="100" height="100" alt="TV_Adware_-_Evil_Red_Eyes" src="https://github.com/user-attachments/assets/73d019f9-23f3-45af-9e68-2b814cb301d1" />
-
-helooo
+<img width="500" height="500" alt="TV_Adware_-_Evil_Red_Eyes-Picsart-BackgroundRemover" src="https://github.com/user-attachments/assets/fb16cab6-14f4-47a1-867f-aae1d38003ae" />             "want a special epic keyboard?"  
 
 
 <!--
